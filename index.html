@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Init-Init Pandesal — Fresh Pandesal at Your Door Every Morning</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="logo">🥖 Init-Init <span>Pandesal</span></div>
+    <nav><a href="#plans">Plans</a><a href="#build">Build your order</a><a href="#bakery">Bakery view</a></nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <p class="pill">Delivered 5:30–6:30 AM · Gusa, Lapasan, Cugman, Bulua</p>
+      <h1>Init-init nga pandesal, <em>naa na sa pultahan</em> before you wake up.</h1>
+      <p class="lead">Subscribe once and we hang a fresh bag on your gate every morning. Pause anytime, skip days, pay weekly.</p>
+      <a class="btn" href="#build">Start my subscription</a>
+    </div>
+    <div class="bag" aria-hidden="true">
+      <div class="steam s1"></div><div class="steam s2"></div><div class="steam s3"></div>
+      <div class="paper"><span>INIT-INIT</span><div class="buns"><i></i><i></i><i></i><i></i><i></i></div></div>
+    </div>
+  </section>
+
+  <section id="plans" class="plans">
+    <h2>Pick a plan</h2>
+    <div class="plan-grid" id="planGrid"></div>
+  </section>
+
+  <section id="build" class="build">
+    <div class="builder card">
+      <h2>Build your weekly order</h2>
+      <label>Plan<select id="plan"></select></label>
+      <p class="muted small">Tap a day to skip it. Change the quantity for each day.</p>
+      <div class="days" id="days"></div>
+      <h3>Add-ons (every delivery)</h3>
+      <div id="addons" class="addons"></div>
+      <div class="row">
+        <label>Barangay<select id="brgy"></select></label>
+        <label>Name<input id="cName" placeholder="Your name"></label>
+      </div>
+      <label>Address / landmark<input id="cAddr" placeholder="e.g. Blue gate beside the sari-sari store"></label>
+    </div>
+    <aside class="summary card">
+      <h2>Weekly summary</h2>
+      <div id="sumLines" class="lines"></div>
+      <div class="total"><span>Per week</span><b id="sumTotal">₱0</b></div>
+      <p class="muted small" id="sumNote"></p>
+      <button class="btn full" id="subscribe">Subscribe</button>
+    </aside>
+  </section>
+
+  <section id="bakery" class="bakery">
+    <div class="bk-head">
+      <h2>Bakery view: tomorrow's production</h2>
+      <label>For <select id="bkDay"></select></label>
+    </div>
+    <div class="bk-grid">
+      <div class="card"><span class="muted">Pandesal to bake</span><b id="bkPandesal">0</b><small id="bkBatches"></small></div>
+      <div class="card"><span class="muted">Deliveries</span><b id="bkStops">0</b><small>households</small></div>
+      <div class="card"><span class="muted">Flour needed</span><b id="bkFlour">0 kg</b><small>approx. 25 g per pandesal</small></div>
+      <div class="card"><span class="muted">Weekly revenue</span><b id="bkRevenue">₱0</b><small>from all subscribers</small></div>
+    </div>
+    <div class="card">
+      <h3>Delivery route sheet</h3>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Barangay</th><th>Subscriber</th><th>Address</th><th>Pandesal</th><th>Add-ons</th><th></th></tr></thead>
+        <tbody id="route"></tbody>
+      </table></div>
+    </div>
+  </section>
+
+  <footer>Init-Init Pandesal is a fictional bakery made for a portfolio project by John Francis. Prices are samples.</footer>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
